@@ -6,7 +6,7 @@ Lista::Lista() {
 	fim = nullptr;
 }
 
-void Lista::insereFim(int d) {
+void Lista::insereFim(Vertice *d) {
 	No* novoNo = new No(d);
 	if(inicio == nullptr) {
 		inicio = novoNo;
@@ -19,8 +19,9 @@ void Lista::insereFim(int d) {
 	++tam;
 }
 
-No* Lista::retornaInicio() {
-	return inicio;
+Vertice* Lista::retornaInicio() {
+	if(inicio == nullptr) return nullptr;
+	return inicio->dado;
 }
 
 void Lista::removeInicio() {
