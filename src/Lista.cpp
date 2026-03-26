@@ -1,4 +1,5 @@
 #include "../include/Lista.hpp"
+#include "../include/Vertice.hpp"
 
 Lista::Lista() {
 	tam = 0;
@@ -43,6 +44,18 @@ void Lista::removeInicio() {
 
 int Lista::retornaTam() {
 	return tam;
+}
+
+Vertice* Lista::buscaItem(int id) {	
+	No* atual = inicio;
+	while(atual != nullptr) {
+		if(atual->dado->retornaId() == id) {
+			return atual->dado;
+		}
+		atual = atual->prox;
+	}
+
+	return nullptr;
 }
 
 Lista::~Lista() {
