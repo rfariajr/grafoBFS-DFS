@@ -1,13 +1,17 @@
 #ifndef LISTA_HPP
 #define LISTA_HPP
 
+#include "../include/Vertice.hpp"
+
 struct No {
-	int dado;
+	Vertice *dado;
 	No *prox;
 	
-	No(int dado) {
-		this->dado = dado;
-		prox = nullptr;
+	No(Vertice *v)
+		:dado(v),
+		prox(nullptr)
+	{
+
 	}
 };
 
@@ -19,8 +23,8 @@ class Lista {
 
 	public:
 		Lista();
-		void insereFim(int d);
-		No* retornaInicio();
+		void insereFim(Vertice *d);
+		Vertice* retornaInicio();
 		void removeInicio();
 		int retornaTam();
 		~Lista();
