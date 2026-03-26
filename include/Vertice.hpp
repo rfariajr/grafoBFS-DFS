@@ -11,7 +11,10 @@ class Vertice {
 	
 	public:
 		Vertice();
-		Vertice(int dado, int g, Vertice **v);
+		Vertice(int dado);
+		void preencheVizinhos(Vertice **v);
+		void mudaGrau(int g);
+		int retornaId();
 		~Vertice();
 };
 

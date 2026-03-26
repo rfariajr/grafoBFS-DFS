@@ -1,7 +1,7 @@
 #ifndef LISTA_HPP
 #define LISTA_HPP
 
-#include "../include/Vertice.hpp"
+class Vertice;
 
 struct No {
 	Vertice *dado;
@@ -27,6 +27,9 @@ class Lista {
 		Vertice* retornaInicio();
 		void removeInicio();
 		int retornaTam();
+		Vertice* buscaItem(int id);
 		~Lista();
 
 };
+
+#endif
