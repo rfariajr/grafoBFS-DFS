@@ -1,20 +1,20 @@
 #ifndef VERTICE_HPP
 #define VERTICE_HPP
 
-#include "../include/Lista.hpp"
+#include <vector>
 
 class Vertice {
 	private:
 		int id;
 		int grau;
-		Vertice** vizinhos;
+		std::vector<Vertice*> vizinhos;
 	
 	public:
 		Vertice();
 		Vertice(int dado);
-		void preencheVizinhos(Vertice **v);
-		void mudaGrau(int g);
+		void adicionaVizinho(Vertice* v);
 		int retornaId();
+		void escreveVizinhos();
 		~Vertice();
 };
 

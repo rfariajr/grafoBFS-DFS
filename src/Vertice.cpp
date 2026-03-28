@@ -1,40 +1,36 @@
+#include <iostream>
+
 #include "../include/Vertice.hpp"
 
 Vertice::Vertice()
 	: id(-1),
-	grau(0),
-	vizinhos(nullptr)
+	grau(0)
 {
 
 }
 
 Vertice::Vertice(int dado) 
 	: id(dado),
-	grau(0),
-	vizinhos(nullptr)
+	grau(0)
 {
 
 }
 
-void Vertice::preencheVizinhos(Vertice **v) {
-	if(grau == 0) return;
-	vizinhos = new Vertice*[grau];
-
-	for(int i = 0; i < grau; ++i) {
-		vizinhos[i] = v[i];		
-	}
-}
-
-void Vertice::mudaGrau(int g) {
-	grau = g;
+void Vertice::adicionaVizinho(Vertice *v) {
+	vizinhos.push_back(v);
+	++grau;
 }
 
 int Vertice::retornaId() {
 	return id;
 }
 
-Vertice::~Vertice() {
-	if(vizinhos != nullptr) {
-		delete[] vizinhos;
+void Vertice::escreveVizinhos() {
+	for(int i = 0; i < grau; ++i) {
+		std::cout << " " << vizinhos[i]->retornaId();
 	}
+}
+
+Vertice::~Vertice() {
+
 }
