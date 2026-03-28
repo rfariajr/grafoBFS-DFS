@@ -1,18 +1,45 @@
 #include <iostream>
+#include <string>
 
-#include "../include/Lista.hpp"
+#include "../include/Grafo.hpp"
+#include "../include/Vertice.hpp"
+
+/*
+qntVertices
+id grau idvizinho1 
+
+ */
 
 int main(void) {
 	int qnt = 0;
 	//Recebe a quantidade de vértices do grafo
 	std::cin >> qnt;
 	
-	//Cria o vetor para armazenar cada vértice
-	Vertice** v = new Vertice*[qnt];
-	
 	//Cria a lista encadeada de vértices
-	Lista grafo;
+	Grafo grafo(qnt);
+	
+	int idAtual = -1;
 
+	while(std::cin >> idAtual) {
+		Vertice *pAtual = grafo.retornaVertice(idAtual);
+		
+		int grauAtual;
+		std::cin >> grauAtual;
+
+		for(int i = 0; i < grauAtual; ++i) {
+			int idVizinho;
+			std::cin >> idVizinho;
+
+			Vertice *pVizinho = grafo.retornaVertice(idVizinho);
+			
+			//Cria a aresta
+			pAtual->adicionaVizinho(pVizinho);
+		}
+	}
+	
+	grafo.escreveGrafo();
+
+	/*
 	//Preenche a lista de vértices
 	for(int i = 0; i < qnt; ++i) {
 		v[i] = new Vertice(i);
@@ -43,5 +70,6 @@ int main(void) {
 		delete v[i];
 	}
 	delete[] v;
+	*/
 	return 0;
 }
