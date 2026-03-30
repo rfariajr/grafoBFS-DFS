@@ -15,6 +15,7 @@ class Grafo {
 		Grafo(int n);
 		Vertice* retornaVertice(int itemProcurado);
 		void escreveGrafo();
+		void buscaLargura(int idRaiz);
 		~Grafo();
 };
 
