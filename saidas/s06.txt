@@ -1,0 +1,57 @@
+Busca Largura vértice 0
+Nível 0:
+0 2
+
+Nível 1:
+2 3
+
+Nível 2:
+3N/A
+
+Busca Largura vértice 1
+Nível 0:
+1N/A
+
+Busca Largura vértice 2
+Nível 0:
+2 0 3
+
+Nível 1:
+0N/A
+3N/A
+
+Busca Largura vértice 3
+Nível 0:
+3 2
+
+Nível 1:
+2 0
+
+Nível 2:
+0N/A
+
+Busca Largura vértice 4
+Nível 0:
+4N/A
+
+Busca profundidade vértice 0
+0 
+2 
+3 
+
+Busca profundidade vértice 1
+1 
+
+Busca profundidade vértice 2
+2 
+0 
+3 
+
+Busca profundidade vértice 3
+3 
+2 
+0 
+
+Busca profundidade vértice 4
+4 
+

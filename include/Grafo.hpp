@@ -17,6 +17,7 @@ class Grafo {
 		void escreveGrafo();
 		void buscaLargura(int idRaiz);
 		void buscaProfundidade(int idRaiz);
+		void resetaVisitadosGrafo();
 		~Grafo();
 };
 
