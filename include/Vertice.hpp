@@ -7,6 +7,7 @@ class Vertice {
 	private:
 		int id;
 		int grau;
+		bool visitado;
 		std::vector<Vertice*> vizinhos;
 	
 	public:
@@ -15,6 +16,10 @@ class Vertice {
 		void adicionaVizinho(Vertice* v);
 		int retornaId();
 		void escreveVizinhos();
+		int retornaGrau();
+		std::vector<Vertice*>* retornaVizinhos();
+		bool retornaVisitado();
+		void defineVisitado(bool valor);
 		~Vertice();
 };
 

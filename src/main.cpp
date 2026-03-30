@@ -37,7 +37,8 @@ int main(void) {
 		}
 	}
 	
-	grafo.escreveGrafo();
+	grafo.buscaLargura(21);
+	//grafo.escreveGrafo();
 
 	/*
 	//Preenche a lista de vértices
