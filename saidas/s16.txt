@@ -1,0 +1,455 @@
+Busca Largura vértice 0
+Nível 0:
+0 2 4 5 6 7 8 9 10 11
+
+Nível 1:
+2 1 3 12
+4N/A
+5N/A
+6N/A
+7N/A
+8N/A
+9N/A
+10N/A
+11N/A
+
+Nível 2:
+1N/A
+3N/A
+12N/A
+
+Busca Largura vértice 1
+Nível 0:
+1 2 4 5 6 7 9 10
+
+Nível 1:
+2 0 3 8 12
+4N/A
+5N/A
+6 11
+7N/A
+9N/A
+10N/A
+
+Nível 2:
+0N/A
+3N/A
+8N/A
+12N/A
+11N/A
+
+Busca Largura vértice 2
+Nível 0:
+2 0 1 3 6 8 9 10 12
+
+Nível 1:
+0 4 5 7 11
+1N/A
+3N/A
+6N/A
+8N/A
+9N/A
+10N/A
+12N/A
+
+Nível 2:
+4N/A
+5N/A
+7N/A
+11N/A
+
+Busca Largura vértice 3
+Nível 0:
+3 2 4 5 6 7 9 11 12
+
+Nível 1:
+2 0 1 8 10
+4N/A
+5N/A
+6N/A
+7N/A
+9N/A
+11N/A
+12N/A
+
+Nível 2:
+0N/A
+1N/A
+8N/A
+10N/A
+
+Busca Largura vértice 4
+Nível 0:
+4 0 1 3 6 8 9 10
+
+Nível 1:
+0 2 5 7 11
+1N/A
+3 12
+6N/A
+8N/A
+9N/A
+10N/A
+
+Nível 2:
+2N/A
+5N/A
+7N/A
+11N/A
+12N/A
+
+Busca Largura vértice 5
+Nível 0:
+5 0 1 3 6 7 10 12
+
+Nível 1:
+0 2 4 8 9 11
+1N/A
+3N/A
+6N/A
+7N/A
+10N/A
+12N/A
+
+Nível 2:
+2N/A
+4N/A
+8N/A
+9N/A
+11N/A
+
+Busca Largura vértice 6
+Nível 0:
+6 0 1 2 3 4 5 10 11
+
+Nível 1:
+0 7 8 9
+1N/A
+2 12
+3N/A
+4N/A
+5N/A
+10N/A
+11N/A
+
+Nível 2:
+7N/A
+8N/A
+9N/A
+12N/A
+
+Busca Largura vértice 7
+Nível 0:
+7 0 1 3 5 8 9 10 11 12
+
+Nível 1:
+0 2 4 6
+1N/A
+3N/A
+5N/A
+8N/A
+9N/A
+10N/A
+11N/A
+12N/A
+
+Nível 2:
+2N/A
+4N/A
+6N/A
+
+Busca Largura vértice 8
+Nível 0:
+8 0 2 4 7 10 11 12
+
+Nível 1:
+0 5 6 9
+2 1 3
+4N/A
+7N/A
+10N/A
+11N/A
+12N/A
+
+Nível 2:
+5N/A
+6N/A
+9N/A
+1N/A
+3N/A
+
+Busca Largura vértice 9
+Nível 0:
+9 0 1 2 3 4 7 11 12
+
+Nível 1:
+0 5 6 8 10
+1N/A
+2N/A
+3N/A
+4N/A
+7N/A
+11N/A
+12N/A
+
+Nível 2:
+5N/A
+6N/A
+8N/A
+10N/A
+
+Busca Largura vértice 10
+Nível 0:
+10 0 1 2 4 5 6 7 8 11
+
+Nível 1:
+0 9
+1N/A
+2 3 12
+4N/A
+5N/A
+6N/A
+7N/A
+8N/A
+11N/A
+
+Nível 2:
+9N/A
+3N/A
+12N/A
+
+Busca Largura vértice 11
+Nível 0:
+11 0 3 6 7 8 9 10 12
+
+Nível 1:
+0 2 4 5
+3N/A
+6 1
+7N/A
+8N/A
+9N/A
+10N/A
+12N/A
+
+Nível 2:
+2N/A
+4N/A
+5N/A
+1N/A
+
+Busca Largura vértice 12
+Nível 0:
+12 2 3 5 7 8 9 11
+
+Nível 1:
+2 0 1 6 10
+3 4
+5N/A
+7N/A
+8N/A
+9N/A
+11N/A
+
+Nível 2:
+0N/A
+1N/A
+6N/A
+10N/A
+4N/A
+
+Busca profundidade vértice 0
+0 
+2 
+1 
+3 
+12 
+4 
+5 
+6 
+7 
+8 
+9 
+10 
+11 
+
+Busca profundidade vértice 1
+1 
+2 
+0 
+11 
+3 
+8 
+12 
+4 
+5 
+6 
+7 
+9 
+10 
+
+Busca profundidade vértice 2
+2 
+0 
+4 
+5 
+7 
+11 
+1 
+3 
+6 
+8 
+9 
+10 
+12 
+
+Busca profundidade vértice 3
+3 
+2 
+0 
+1 
+8 
+10 
+4 
+5 
+6 
+7 
+9 
+11 
+12 
+
+Busca profundidade vértice 4
+4 
+0 
+2 
+12 
+5 
+7 
+11 
+1 
+3 
+6 
+8 
+9 
+10 
+
+Busca profundidade vértice 5
+5 
+0 
+2 
+4 
+8 
+9 
+11 
+1 
+3 
+6 
+7 
+10 
+12 
+
+Busca profundidade vértice 6
+6 
+0 
+7 
+12 
+8 
+9 
+1 
+2 
+3 
+4 
+5 
+10 
+11 
+
+Busca profundidade vértice 7
+7 
+0 
+2 
+4 
+6 
+1 
+3 
+5 
+8 
+9 
+10 
+11 
+12 
+
+Busca profundidade vértice 8
+8 
+0 
+5 
+1 
+3 
+6 
+9 
+2 
+4 
+7 
+10 
+11 
+12 
+
+Busca profundidade vértice 9
+9 
+0 
+5 
+6 
+8 
+10 
+1 
+2 
+3 
+4 
+7 
+11 
+12 
+
+Busca profundidade vértice 10
+10 
+0 
+9 
+3 
+12 
+1 
+2 
+4 
+5 
+6 
+7 
+8 
+11 
+
+Busca profundidade vértice 11
+11 
+0 
+2 
+1 
+4 
+5 
+3 
+6 
+7 
+8 
+9 
+10 
+12 
+
+Busca profundidade vértice 12
+12 
+2 
+0 
+4 
+1 
+6 
+10 
+3 
+5 
+7 
+8 
+9 
+11 
+

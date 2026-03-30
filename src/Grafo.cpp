@@ -14,9 +14,10 @@ Grafo::Grafo()
 Grafo::Grafo(int n)
 	: numVertices(n)
 {
+	vertices.reserve(n);
+
 	for(int i = 0; i < numVertices; ++i) {
-		Vertice v(i);
-		vertices.push_back(v);
+		vertices.emplace_back(i);
 	}
 }
 
@@ -33,6 +34,10 @@ void Grafo::escreveGrafo() {
 }
 
 void Grafo::buscaLargura(int idRaiz) {
+	resetaVisitadosGrafo();
+	
+	std::cout << "Busca Largura vértice " << idRaiz << std::endl;
+	
 	vertices[idRaiz].defineVisitado(true);
 	
 	std::vector<Vertice*> primeiroNivel;
@@ -72,9 +77,14 @@ void Grafo::buscaLargura(int idRaiz) {
 		lista.push_back(proximoNivel);
 		++i;
 	}
+	std::cout << std::endl;
 }
 
 void Grafo::buscaProfundidade(int idRaiz) {
+	resetaVisitadosGrafo();
+	
+	std::cout << "Busca profundidade vértice " << idRaiz << std::endl;
+
 	vertices[idRaiz].defineVisitado(true);
 
 	std::stack<Vertice*> pilha;
@@ -98,6 +108,14 @@ void Grafo::buscaProfundidade(int idRaiz) {
 		}
 		
 		std::cout << std::endl;
+	}
+	
+	std::cout << std::endl;
+}
+
+void Grafo::resetaVisitadosGrafo() {
+	for(int i = 0; i < numVertices; ++i) {
+		vertices[i].defineVisitado(false);
 	}
 }
 
