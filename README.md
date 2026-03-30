@@ -1,2 +1,2 @@
 # grafoBuscaLargura
-Algoritmo c++ que implementa a busca em largura
+Algoritmo c++ que implementa as buscas em largura e profundidade.
