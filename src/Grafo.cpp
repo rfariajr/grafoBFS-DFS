@@ -1,4 +1,5 @@
 #include <iostream>
+#include <stack>
 #include <vector>
 
 #include "../include/Grafo.hpp"
@@ -42,7 +43,7 @@ void Grafo::buscaLargura(int idRaiz) {
 	
 	int i = 0;
 
-	while(i < lista.size() && !lista[i].empty()) {
+	while(i < static_cast<int>(lista.size()) && !lista[i].empty()) {
 		std::cout << "Nível " << i << ":" << std::endl;
 		
 		std::vector<Vertice*> proximoNivel;
@@ -70,6 +71,33 @@ void Grafo::buscaLargura(int idRaiz) {
 
 		lista.push_back(proximoNivel);
 		++i;
+	}
+}
+
+void Grafo::buscaProfundidade(int idRaiz) {
+	vertices[idRaiz].defineVisitado(true);
+
+	std::stack<Vertice*> pilha;
+	pilha.push(&vertices[idRaiz]);
+
+	while(!pilha.empty()) {
+		Vertice* pAtual = pilha.top();
+		pilha.pop();
+
+		std::cout << pAtual->retornaId() << " ";
+
+		std::vector<Vertice*>* vizinhosPtr = pAtual->retornaVizinhos();
+
+		for(auto it = vizinhosPtr->rbegin(); it != vizinhosPtr->rend(); ++it) {
+			Vertice* pVizinho = *it;
+			
+			if(!pVizinho->retornaVisitado()) {
+				pVizinho->defineVisitado(true);
+				pilha.push(pVizinho);
+			}
+		}
+		
+		std::cout << std::endl;
 	}
 }
 
